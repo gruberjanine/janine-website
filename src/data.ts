@@ -122,11 +122,11 @@ export const RESUME_DATA = {
   ],
   videos: [
     {
-      id: "w4SSIKtgeCY",
+      id: "2gHnrLxOANo",
       title: "Video 1"
     },
     {
-      id: "2n2COYGuHQE",
+      id: "xJC5LR1EpmQ",
       title: "Video 2"
     },
     {
