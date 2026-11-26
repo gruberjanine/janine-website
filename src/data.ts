@@ -28,6 +28,30 @@ export const RESUME_DATA = {
   calendar: {
     upcoming: [
       {
+        date: "09.12.2026",
+        time: "15:00",
+        title: "Konzert – Yehudi Menuhin Live Music Now",
+        description: "Adventkonzert",
+        location: "Haus zum Leben Trazerberg, Schrutkagasse 63, 1130 Wien",
+        details: "Konzert für Bewohner:innen (nicht öffentlich)"
+      },
+      {
+        date: "16.12.2026",
+        time: "16:00",
+        title: "Konzert – Yehudi Menuhin Live Music Now",
+        description: "Weihnachtsfeier",
+        location: "Johanniter Residenz Schichtgründe, Erna-Musik-Gasse 1, 1210 Wien",
+        details: "Konzert für Bewohner:innen (nicht öffentlich)"
+      },
+      {
+        date: "22.12.2026",
+        time: "15:00",
+        title: "Konzert – Yehudi Menuhin Live Music Now",
+        description: "Weihnachtskonzert",
+        location: "Haus St. Elisabeth, Nußwaldgasse 10–12, 1190 Wien",
+        details: "Konzert für Bewohner:innen (nicht öffentlich)"
+      },
+      {
         date: "05.09.2026",
         time: "20:00",
         title: "Abschlusskonzert Meisterkurs Kammersängerin Brigitte Fassbaender",
